@@ -191,6 +191,8 @@ export default function Tasks()
           }
 
           // Se nao, mostra a visualizacao normal
+
+          //TODO: Refatorar pra um componente TaskItem.jsx, pra nao ficar essa funcao gigante aqui dentro do Tasks.jsx
           return (
               <li key={task.id} className="task-item">
                   <div className="task-content">
@@ -221,7 +223,7 @@ export default function Tasks()
   };
 
   return (
-    <div className="tasks-container">
+    <main className="tasks-container">
       <div className="tasks-header">
         <h1>SISTEMA DE TAREFAS</h1>
         <button onClick={handleLogout} className="btn-logout">DESCONECTAR</button>
@@ -261,6 +263,6 @@ export default function Tasks()
       <ul className="tasks-list">
         {renderTasksList()}
       </ul>
-    </div>
+    </main>
   );
 }

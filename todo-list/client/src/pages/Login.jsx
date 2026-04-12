@@ -2,8 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
 
-// O mesmo CSS base, pois o layout é igual
-import "./Auth.css";
+import AuthLayout from "../components/AuthLayout";
 
 export default function Login()
 {
@@ -51,41 +50,26 @@ export default function Login()
   };
 
   return (
-    <div className="register-container">
-      <h1>AUTENTICAR</h1>
-      <h2>ACESSE O SISTEMA</h2>
+    <AuthLayout title="AUTENTICAR" subtitle="ACESSE O SISTEMA" error={error}>
 
-      {error && <p className="msg-error">{error}</p>}
-      
-      <form onSubmit={handleLogin} className="register-form">
-        <label>
-          Email:
-          <input 
-            type="email" 
-            value={email} 
-            onChange={(e) => setEmail(e.target.value)} 
-            required
-          />
-        </label>
+        <form onSubmit={handleLogin} className="register-form">
+            <label>
+              Email:
+              <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} required />
+            </label>
 
-        <label>
-          Senha:
-          <input 
-            type="password" 
-            value={password} 
-            onChange={(e) => setPassword(e.target.value)} 
-            required
-          />
-        </label>
+            <label>
+              Senha:
+              <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} required />
+            </label>
 
-        <button type="submit" className="btn-submit">
-          ENTRAR
-        </button>
+            <button type="submit" className="btn-submit">ENTRAR</button>
 
-        <p className="register-question">
-          Primeiro acesso? <span onClick={() => navigate("/register")} className="login-link">Crie uma conta</span>
-        </p>
-      </form>
-    </div>
+            <p className="register-question">
+              Primeiro acesso? <span onClick={() => navigate("/register")} className="login-link">Crie uma conta</span>
+            </p>
+        </form>
+
+    </AuthLayout>
   );
 }

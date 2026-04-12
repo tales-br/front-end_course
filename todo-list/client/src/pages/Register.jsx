@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
 
-import "./Auth.css";
+import AuthLayout from "../components/AuthLayout";
 
 export default function Register()
 {
@@ -10,7 +10,7 @@ export default function Register()
         //Hooks de input
     const [name, setName] = useState("");
     const [email, setEmail] = useState("");
-    const [password, setPassord] = useState("");
+    const [password, setPassword] = useState("");
 
         //Hooks de feedback
     const [error, setError] = useState("");
@@ -54,56 +54,29 @@ export default function Register()
     };
 
     return (
-        <div className="register-container">
-        <h1>REGISTRE-SE</h1>
-        <h2>AGORA</h2>
+        <AuthLayout title="REGISTRE-SE" subtitle="AGORA" error={error} success={success}>
+            <form onSubmit={handleFormRegister} className="register-form">
+                <label>
+                    Nome:
+                    <input type="text" value={name} onChange={(e) => setName(e.target.value)} required />
+                </label>
 
-        {/* Exibição condicional de mensagens de erro ou sucesso */}
-        {error && <p className="msg-error">{error}</p>}
-        {success && <p className="msg-success">{success}</p>}
-        
-        <form onSubmit={handleFormRegister} className="register-form">
-            <label>
-                Nome:
-                <input 
-                    type="text" 
-                    value={name} 
-                    onChange={(e) => setName(e.target.value)} 
-                    required
-                />
-            </label>
+                <label>
+                    Email:
+                    <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} required />
+                </label>
 
-            <label>
-                Email:
-                <input 
-                    type="email" 
-                    value={email} 
-                    onChange={(e) => setEmail(e.target.value)} 
-                    required
-                />
-            </label>
-            <br />
+                <label>
+                    Senha:
+                    <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} required />
+                </label>
 
-            <label>
-                Senha:
-                <input 
-                    type="password" 
-                    value={password} 
-                    onChange={(e) => setPassord(e.target.value)} 
-                    required
-                />
-            </label>
-            <br />
+                <button type="submit" className="btn-submit">VAI</button>
 
-            <button type="submit" className="btn-submit">
-                VAI
-            </button>
-
-            <p className="register-question">Já possui uma conta? <span onClick={() => navigate("/login") } className="login-link">
-                Login aqui
-            </span></p>
-        </form>
-
-        </div>
+                <p className="register-question">
+                    Já possui uma conta? <span onClick={() => navigate("/login") } className="login-link">Login aqui</span>
+                </p>
+            </form>
+        </AuthLayout>
     );
 }

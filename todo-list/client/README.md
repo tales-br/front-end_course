@@ -1,16 +1,16 @@
-# React + Vite
+# Atividade da disciplina - FRONTEND
+Este projeto foi desenvolvido como Atividade Prática Supervisionada (APS), com foco absoluto em boas práticas de desenvolvimento, componentização e consumo eficiente de APIs.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Projeto
+Uma aplicação web, desenvolvida em **React** (via **Vite**), para gestão de tarefas. A interface adota uma identidade visual *Biohazard*, utilizando tons de chumbo e amarelo néon, com um alto contraste para uma boa experiência de utilizador (UX) sem perder a temática.
 
-Currently, two official plugins are available:
+## Funcionalidades Principais
+* **Autenticação:** 
+* **CRUD Completo:** 
+* **Rotas Protegidas:** 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tecnologias Utilizadas
+* **React (via uso do Vite)**
+* **React Router DOM:** (Para a single page Application)
+* **Axios**
+* **CSS3 (Vanilla)**
