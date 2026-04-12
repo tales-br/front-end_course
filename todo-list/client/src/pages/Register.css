@@ -1,0 +1,145 @@
+/* Container Principal */
+.register-container
+{
+    background-color: var(--surface-card);
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 40px;
+    border-radius: 8px;
+    /* Filetinha amarela no topo padrão de painéis de sistema kk */
+    border-top: 4px solid var(--biohazard-yellow); 
+    /* Sombra maneira do material Design */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    text-align: center;
+    
+}
+
+.register-container h1
+{   
+    color: var(--biohazard-yellow);
+    margin-bottom: 5px;
+    letter-spacing: 4px;
+    font-size: 2.5rem;
+}
+
+.register-container h2
+{
+    color: var(--text-secondary);
+    font-size: 1rem;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.register-form
+{
+  display: flex;
+  flex-direction: column;
+  gap: 18px; /* Aqui é o espaco do flexbox */
+  text-align: left;
+}
+
+.register-form label
+{
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.register-form input
+{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--input-border);
+    border-radius: 6px;
+    background-color: var(--input-bg);
+    color: var(--text-primary);
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.register-form input:focus
+{
+    outline: none;
+    border-color: var(--biohazard-yellow);
+    box-shadow: 0 0 8px rgba(255, 234, 0, 0.3); /*REFATORAR: HARDCODE*/
+}
+
+.btn-submit
+{
+    background-color: var(--biohazard-yellow);
+    color: #000000;
+    border: none;
+    padding: 12px;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-submit:hover
+{
+    background-color: var(--biohazard-hover);
+}
+
+.btn-submit:active
+{
+  transform: scale(0.98); /* Pra dar a sensacao de clique*/
+}
+
+.login-link
+{
+    color: var(--biohazard-yellow);
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.login-link:hover
+{
+    color: var(--biohazard-hover);
+    text-decoration: underline;
+}
+
+.register-question
+{
+    margin-top: 2px;
+    font-size: 0.8rem;
+    color: var(--text-primary);
+    text-align: center;
+}
+
+.margin-top
+{
+  margin-top: 20px;
+}
+
+/*Cores hardcode pois são situações especificas*/
+
+.msg-error
+{
+    color: #FF5252; 
+    font-weight: bold; 
+    background: rgba(255, 82, 82, 0.1); 
+    padding: 12px; 
+    border-radius: 6px;
+    border-left: 4px solid #FF5252;
+    font-size: 0.9rem;
+}
+
+.msg-success
+{ 
+    color: #69F0AE; 
+    font-weight: bold; 
+    background: rgba(105, 240, 174, 0.1); 
+    padding: 12px; 
+    border-radius: 6px;
+    border-left: 4px solid #69F0AE;
+    font-size: 0.9rem;
+}
