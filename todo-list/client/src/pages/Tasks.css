@@ -1,0 +1,302 @@
+/* Container Principal do Painel */
+.tasks-container
+{
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: var(--surface-card);
+  border-radius: 8px;
+  border-top: 4px solid var(--biohazard-yellow);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Cabeçalho do Painel */
+.tasks-header
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--input-border);
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.tasks-header h1 
+{
+  color: var(--biohazard-yellow);
+  letter-spacing: 0.7rem;
+  font-size: 2rem;
+  margin: 0;
+  padding-left: 40px;
+}
+
+.btn-logout
+{
+  background-color: transparent;
+  color: #FF5252;
+  border: 1px solid #FF5252;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-logout:hover
+{
+  background-color: rgba(255, 82, 82, 0.1);
+}
+
+/* Formulário de Criação */
+.create-task-form
+{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+  background-color: var(--input-bg);
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px dashed var(--input-border);
+}
+
+.form-group input,
+.form-group-row input[type="date"] 
+{
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  background-color: var(--surface-card);
+  color: var(--text-primary);
+  font-size: 16px;
+  transition: border-color 0.3s;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group-row input[type="date"]:focus 
+{
+  outline: none;
+  border-color: var(--biohazard-yellow);
+}
+
+.form-group-row
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+.date-label
+{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: bold;
+  flex: 1;
+}
+
+.btn-add
+{
+  background-color: var(--biohazard-yellow);
+  color: #000000;
+  border: none;
+  padding: 12px 24px;
+  height: 45px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  white-space: nowrap;
+}
+
+.btn-add:hover
+{
+  background-color: var(--biohazard-hover);
+}
+
+.btn-add:active
+{
+  transform: scale(0.98);
+}
+
+/* Lista de Tarefas */
+.tasks-list
+{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-item
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--input-bg);
+  padding: 16px;
+  border-radius: 6px;
+  border-left: 3px solid var(--text-secondary);
+  transition: transform 0.2s;
+}
+
+.task-item:hover
+{
+  transform: translateX(5px);
+  border-left-color: var(--biohazard-yellow);
+}
+
+.task-content
+{
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.task-title
+{
+  color: var(--text-primary);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.task-desc
+{
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin: 5px 0;
+}
+
+.task-meta
+{
+  display: flex;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+.task-date
+{
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+}
+
+.task-deadline
+{
+  color: var(--biohazard-yellow);
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.btn-delete
+{
+  background-color: transparent;
+  color: var(--text-secondary);
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.btn-delete:hover
+{
+  color: #FF5252;
+}
+
+.empty-state
+{
+  text-align: center;
+  color: var(--text-secondary);
+  padding: 40px 0;
+  font-style: italic;
+}
+
+/* ESTILOS DOS INPUTS DE EDIÇÃO */
+.edit-task-form
+{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    background-color: var(--surface-card);
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid var(--biohazard-yellow);
+}
+
+.edit-task-form input
+{
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  background-color: var(--bg-industrial);
+  color: var(--text-primary);
+  font-size: 16px;
+  transition: border-color 0.3s;
+  box-sizing: border-box;
+}
+
+/* Efeito de foco (brilho amarelo) tipo no da criação */
+.edit-task-form input:focus
+{
+  outline: none;
+  border-color: var(--biohazard-yellow);
+  box-shadow: 0 0 8px rgba(255, 234, 0, 0.3);
+}
+
+.edit-actions
+{
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+/* Ajuste fino nos botões de salvar/cancelar para combinarem mais com o tema, tava muito zoado */
+.btn-save
+{
+  background-color: #69F0AE;
+  color: #000000;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: transform 0.1s, opacity 0.2s;
+}
+
+.btn-save:hover
+{ 
+  opacity: 0.8; 
+}
+
+.btn-save:active
+{ 
+  transform: scale(0.95); 
+}
+
+.btn-cancel
+{
+  background-color: transparent;
+  color: #FF5252;
+  border: 1px solid #FF5252;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-cancel:hover
+{ 
+  background-color: rgba(255, 82, 82, 0.1); 
+}
