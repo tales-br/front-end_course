@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
 
-import "./Register.css";
+import "./Auth.css";
 
 export default function Register()
 {
@@ -20,7 +20,8 @@ export default function Register()
     const navigate = useNavigate();
 
     //Função para travar o comportamento do envio do form
-    const handleFormRegister = async (e) =>{
+    const handleFormRegister = async (e) =>
+    {
         e.preventDefault();
         setSucess("");
         setError("");
@@ -52,7 +53,7 @@ export default function Register()
         }
     };
 
-    return(
+    return (
         <div className="register-container">
         <h1>REGISTRE-SE</h1>
         <h2>AGORA</h2>

@@ -120,11 +120,13 @@
   margin-top: 20px;
 }
 
-/*Cores hardcode pois são situações especificas*/
-
+/*Cores hardcode pois são situações especificas
+     Pra ficar legal: as bordas a esquerda ficam parecendo algo meio "modernoso" 
+      Tranparencia no bg para suavisar 
+*/
 .msg-error
 {
-    color: #FF5252; 
+    color: #FF5252;
     font-weight: bold; 
     background: rgba(255, 82, 82, 0.1); 
     padding: 12px; 
